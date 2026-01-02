@@ -1,3 +1,9 @@
 streamlit
 pandas
-plotly
+pytz
+qrcode
+Pillow
+gspread
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
